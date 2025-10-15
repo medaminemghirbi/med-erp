@@ -1,0 +1,24 @@
+<aside class="app-sidebar bg-white shadow-sm">
+  <div class="sidebar-brand p-3 d-flex align-items-center">
+    <img src="/icon.svg" alt="logo" width="34" class="me-2">
+    <span class="fw-semibold">Pre Clinic</span>
+  </div>
+
+  <nav class="nav flex-column px-2">
+    <h6 class="text-muted px-3 mt-3">Main</h6>
+    <%= link_to '#', class: 'nav-link d-flex align-items-center px-3 py-2' do %>
+      <span class="me-2">🏠</span>
+      <span>Dashboard</span>
+    <% end %>
+
+    <%= link_to doctors_path, class: 'nav-link d-flex align-items-center px-3 py-2' do %>
+      <span class="me-2">👨‍⚕️</span>
+      <span>Doctors</span>
+    <% end %>
+
+    <%= link_to '#', class: 'nav-link d-flex align-items-center px-3 py-2' do %>
+      <span class="me-2">🧾</span>
+      <span>Patients</span>
+    <% end %>
+  </nav>
+</aside>

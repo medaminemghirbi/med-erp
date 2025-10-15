@@ -1,0 +1,17 @@
+// Basic layout styles to approximate the dashboard template
+.app-shell { min-height: 100vh; }
+.app-sidebar {
+  width: 260px;
+  min-height: 100vh;
+  position: sticky;
+  top: 0;
+}
+.app-sidebar .nav-link { color: #4b5563; border-radius: .5rem; }
+.app-sidebar .nav-link:hover { background: #f8f9fa; }
+.app-topbar { position: sticky; top: 0; z-index: 50; }
+.app-main { padding: 1rem; }
+.card { border: none; border-radius: .6rem; }
+
+@media (max-width: 991px) {
+  .app-sidebar { position: relative; width: 100%; }
+}
